@@ -13,10 +13,10 @@ Construo agentes de IA que conectam LLMs aos dados de órgãos públicos e empre
 | Projeto | O que faz | Stack |
 | --- | --- | --- |
 | [capitais-spark-hive-grafana](https://github.com/adrianlnrc/capitais-spark-hive-grafana) | Pipeline bronze/silver/gold com dados do Tesouro das 27 capitais, regras de qualidade, telemetria e dashboards | PySpark, Hive, PostgreSQL, Grafana, Docker |
-| [Fabrica-Agentica-Rakazo](https://github.com/adrianlnrc/Fabrica-Agentica-Rakazo) | Esteira agêntica com semáforo de risco por regras e verificação medida em bench A/B/C | Claude Code, GitHub Actions |
+| [Fabrica-Agentica-Rakazo](https://github.com/adrianlnrc/Fabrica-Agentica-Rakazo) | Esteira agêntica com semáforo de risco por regras e verificação medida em bench A/B/C | Claude Code, Python, GitHub |
 | [Luna](https://github.com/adrianlnrc/Luna) | Agente pessoal no Telegram para lembretes, agenda e estoque | n8n, PostgreSQL, Gemini |
 | [kitchen](https://github.com/adrianlnrc/kitchen) | Fluxo de desenvolvimento com agentes: planejamento, verificação e revisão | Claude Code, Python |
-| [Demandas-RAs-DF](https://github.com/adrianlnrc/Demandas-RAs-DF) | Painel dos principais gargalos das regiões administrativas do DF | Python, PostgreSQL/PostGIS |
+| [Demandas-RAs-DF](https://github.com/adrianlnrc/Demandas-RAs-DF) | Painel dos principais gargalos das regiões administrativas do DF | Python, Pandas, Streamlit, Folium |
 | [rag-pdf-local](https://github.com/adrianlnrc/rag-pdf-local) | Perguntas sobre PDFs com RAG 100% local | LangFlow, Ollama, ChromaDB |
 
 ## Stack
